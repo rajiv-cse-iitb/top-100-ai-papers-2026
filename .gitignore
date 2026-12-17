@@ -1,0 +1,15 @@
+# local-only artifacts (not part of the public page)
+.venv/
+node_modules/
+papers/
+__pycache__/
+*.pyc
+
+# working data and build scripts
+*.json
+*.py
+top100.md
+ENVIRONMENT.md
+package.json
+package-lock.json
+index.md
