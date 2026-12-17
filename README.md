@@ -3,9 +3,10 @@
 A curated list of 100 papers across 10 areas of AI research, each with a one- to two-sentence summary of its contribution and why it matters.
 
 Originally published by alphaXiv: **[The Top 100 AI Papers in 2026](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026)**
+
 Credits: Rehaan Ahmad, Lino Le Van and Daniel Kim (alphaXiv).
 
-Titles link to the arXiv abstract page. An HTML version of this page is available at [index.html](index.html).
+Titles link to the arXiv abstract page.
 
 ## Contents
 
